@@ -1,0 +1,9 @@
+Product_ID,Product_Type,Product_Category,Min_Balance,Interest_Rate_Range,Product_Launch_Date
+PROD001,Savings Account,Deposit,1380.82,0.76-6.11%,2015-08-20
+PROD002,Credit Card,Deposit,304.93,2.90-6.44%,2016-05-05
+PROD003,Personal Loan,Deposit,2292.69,1.15-13.30%,2015-03-04
+PROD004,Mortgage,Lending,1082.35,3.81-9.51%,2020-03-26
+PROD005,Investment Account,Lending,1912.34,0.01-8.51%,2019-09-18
+PROD006,Business Loan,Lending,2458.48,1.86-8.20%,2017-02-15
+PROD007,Auto Loan,Investment,4358.10,4.35-13.40%,2023-07-03
+PROD008,Certificate of Deposit,Investment,3195.13,2.96-12.86%,2016-07-15
